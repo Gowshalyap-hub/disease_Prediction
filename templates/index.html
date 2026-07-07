@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction AI - CodeAlpha</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i> MediPredict
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link active">Home</a></li>
+                <li><a href="#diseases" class="nav-link">Diseases</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Disease Prediction AI</h1>
+            <p>Advanced machine learning for early disease detection</p>
+            <a href="#diseases" class="cta-button">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-background"></div>
+    </div>
+
+    <section class="features-section">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Medical Data</h3>
+                    <p>Input your medical data including symptoms, test results, and health metrics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Analysis</h3>
+                    <p>Advanced ML algorithms analyze patterns and predict disease risk accurately.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Instant Results</h3>
+                    <p>Get immediate risk assessment with confidence scores and recommendations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Confidential</h3>
+                    <p>Your medical information is processed securely with no data storage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="diseases" class="diseases-section">
+        <div class="container">
+            <h2>Supported Diseases</h2>
+            <p class="section-subtitle">Select a disease to analyze your risk</p>
+            
+            <div class="diseases-grid">
+                <div class="disease-card" data-disease="heart_disease">
+                    <div class="disease-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Heart Disease</h3>
+                    <p>Cardiovascular disease risk assessment based on health metrics and blood work.</p>
+                    <button class="select-btn">Analyze Risk</button>
+                </div>
+
+                <div class="disease-card" data-disease="diabetes">
+                    <div class="disease-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>Diabetes</h3>
+                    <p>Type 2 diabetes prediction using glucose levels and health indicators.</p>
+                    <button class="select-btn">Analyze Risk</button>
+                </div>
+
+                <div class="disease-card" data-disease="cancer">
+                    <div class="disease-icon">
+                        <i class="fas fa-ribbon"></i>
+                    </div>
+                    <h3>Breast Cancer</h3>
+                    <p>Malignancy detection using cellular and tissue characteristics.</p>
+                    <button class="select-btn">Analyze Risk</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="models-section">
+        <div class="container">
+            <h2>Advanced Machine Learning</h2>
+            <p class="section-subtitle">Trained with multiple state-of-the-art algorithms</p>
+            
+            <div class="models-grid">
+                <div class="model-card">
+                    <i class="fas fa-cube"></i>
+                    <h4>Logistic Regression</h4>
+                    <p>Fast & interpretable baseline</p>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-tree"></i>
+                    <h4>Random Forest</h4>
+                    <p>Ensemble learning approach</p>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-circle-nodes"></i>
+                    <h4>SVM</h4>
+                    <p>Support Vector Machines</p>
+                </div>
+                <div class="model-card">
+                    <i class="fas fa-shapes"></i>
+                    <h4>XGBoost</h4>
+                    <p>Gradient boosting models</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About This Project</h2>
+            <div class="about-content">
+                <p>MediPredict is a comprehensive disease prediction system built as part of the CodeAlpha Machine Learning Internship. It utilizes advanced classification algorithms trained on medical datasets to predict the risk of multiple diseases.</p>
+                
+                <h3>Key Features:</h3>
+                <ul class="feature-list">
+                    <li><strong>Multi-Disease Support:</strong> Predicts risks for Heart Disease, Diabetes, and Breast Cancer.</li>
+                    <li><strong>Multiple Algorithms:</strong> Compares Logistic Regression, Random Forest, SVM, and XGBoost.</li>
+                    <li><strong>High Accuracy:</strong> Models achieve 90%+ accuracy on validation datasets.</li>
+                    <li><strong>Risk Assessment:</strong> Provides risk levels from Low to Very High with confidence scores.</li>
+                    <li><strong>Real-time Predictions:</strong> Instant analysis of medical data.</li>
+                    <li><strong>User-Friendly:</strong> Clean interface with intuitive disease-specific forms.</li>
+                </ul>
+
+                <h3>Disclaimer:</h3>
+                <p class="disclaimer">⚠️ This tool is for educational and informational purposes only. It should not be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical concerns.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MediPredict | Disease Prediction AI | CodeAlpha Internship</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Prediction -->
+    <div class="modal" id="predictionModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Disease Prediction</h2>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
